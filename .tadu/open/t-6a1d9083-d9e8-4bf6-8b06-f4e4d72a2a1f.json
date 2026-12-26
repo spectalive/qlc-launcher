@@ -3,9 +3,13 @@
   "id": "t-6a1d9083-d9e8-4bf6-8b06-f4e4d72a2a1f",
   "title": "The success banner is never shown on the Mac mini (2026-09-26)",
   "state": "in_progress",
-  "category": "general",
-  "type": "untriaged",
-  "priority": "untriaged",
+  "category": "launch",
+  "type": "chore",
+  "priority": "normal",
+  "kind": "task",
+  "labels": [
+    "follow-up"
+  ],
   "notes": [
     "`open ~/Applications/QLC+ Vibra.app` (LaunchServices, the Dock's path)",
     "started QLC+ on 9998 with the show, but six screen captures over 9 s show no",
@@ -30,6 +34,10 @@
     "it, so testing stopped there) — the actual green ready banner was not",
     "observed. Smallest next step: reinstall the real app (`install.py`, same",
     "`--name`) and click Allow on the first real launch; then confirm the",
-    "banner over the Mac mini's own Wi-Fi-only lock screen next show night."
+    "banner over the Mac mini's own Wi-Fi-only lock screen next show night.",
+    "2026-12-26: Referenced in this checkout: `launch.py`, `notify.py`, `child_output_relay.swift`."
+  ],
+  "done_when": [
+    "Identify the outstanding item in the original scope and document its outcome against the recorded constraints."
   ]
 }
